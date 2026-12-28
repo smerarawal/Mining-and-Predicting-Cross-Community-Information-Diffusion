@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large datasets
+data/raw/*
+!data/raw/.gitkeep
+
+# Trained models
+*.pkl
+*.joblib
+*.pt
+*.pth
+
+# Compressed files
+*.zip
+*.gz
